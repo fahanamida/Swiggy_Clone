@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy</title>
+    <link rel="icon" href="https://static.vecteezy.com/system/resources/thumbnails/050/816/833/small/swiggy-transparent-icon-free-png.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="py-3" style="background: #FF5200;">
+    <div class="container d-flex justify-content-between align-items-center" >
+
+        <div class="d-flex align-items-center gap-2">
+            <img src="./Images/logo1.png" width="40">
+            <h4 class="text-white m-0 fw-bold">Swiggy</h4>
+        </div>
+
+        <nav class="d-none d-md-flex gap-4 text-white fw-semibold">
+            <a href="#" class="nav-link">Swiggy Corporate</a>
+            <a href="#" class="nav-link">Partner with us</a>
+        </nav>
+
+        <div class="d-flex gap-2">
+            <a class="btn btn-outline-light rounded-pill px-4">Get the App</a>
+            <a class="btn btn-dark rounded-pill px-4">Sign In</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero-section text-center text-white" style="background: #FF5200;">
+    <div class="container">
+        <h1 class="hero-title">
+            <b>Order food & groceries.<br>
+            Discover best restaurants. Swiggy it!</b>
+        </h1>
+
+        <div class="row justify-content-center mt-4">
+            <div class="col-lg-4 col-md-6 mb-3">
+                <div class="input-group shadow rounded-pill">
+                    <span class="input-group-text bg-white border-0 rounded-start-pill">
+                        <i class="bi bi-geo-alt-fill text-danger"></i>
+                    </span>
+                    <input type="text" class="form-control border-0" placeholder="Enter your delivery location">
+                    
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-3">
+                <div class="input-group shadow rounded-pill">
+                    <input type="text" class="form-control border-0" placeholder="Search for restaurant, item or more">
+                    <span class="input-group-text bg-white border-0 rounded-end-pill">
+                        <i class="bi bi-search"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <img src="./Images/Veggies1.avif" class="hero-left-img">
+    <img src="./Images/Veggies2.avif" class="hero-right-img">
+
+    <div class="row gap-5 justify-content-center text-center main"   >
+         <div class="card-section custom-card p-2 shadow-sm" id="Main">
+                <h2 class="fw-bold text-dark text-left py-3 " sty><b>FOOD DELIVERY</b></h2>
+                <p class="text-muted">FROM RESTAURANTS</p>
+                <span class="offer-badge">UPTO 60% OFF</span>
+                <img src="./Images/cd1.webp"  style="height: 180px;" class="w-50 h-30 " id="img1">
+                <div class="mt-3">
+                    <a href="#" class="circle-btn">&#8594;</a>
+                </div>
+            </div>
+             <div class="card-section custom-card p-2 shadow-sm" id="Main">
+                <h2 class="fw-bold text-dark text-left py-3 "><b>INSTAMART</b></h2>
+                <p class="text-muted">EAT OUT & SAVE MORE</p>
+                <span class="offer-badge">UPTO 50% OFF</span>
+                <img src="./Images/cd2.png"  style="height: 180px;" class="w-50 h-30 " id="img1">
+                <div class="mt-3">
+                    <a href="#" class="circle-btn">&#8594;</a>
+                </div>
+            </div>
+             <div class="card-section custom-card p-2 shadow-sm" id="Main">
+                <h2 class="fw-bold text-dark text-left py-3 " sty><b>DINEOUT</b></h2>
+                <p class="text-muted">EAT OUT & SAVE MORE</p>
+                <span class="offer-badge">UPTO 50% OFF</span>
+                <img src="./Images/cd3.avif"  style="height: 180px;" class="w-50 h-30 " id="img1">
+                <div class="mt-3">
+                    <a href="#" class="circle-btn">&#8594;</a>
+                </div>
+            </div>
+    </div>
+</section>
+
+<section style="background-color: white;">
+    <div class="container py-5">
+        <h2 class="fw-bold mb-4">Order our best food options</h2>
+        <div id="foodSlider" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="row text-center justify-content-center">
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/3.jpeg" class="img-fluid">
+                            <p>Pothichur</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/Biriyani.png" class="img-fluid">
+                            <p>Biryani</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/shawarma.png" class="img-fluid">
+                            <p>Shawarma</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/Poratta.png" class="img-fluid">
+                            <p>Parotta</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/burger.png" class="img-fluid">
+                            <p>Burger</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/Pizza.png" class="img-fluid">
+                            <p>Piza</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/icecream.png" class="img-fluid">
+                            <p>Ice cream</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/Juice.png" class="img-fluid">
+                            <p>Juice</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/Paratha.png" class="img-fluid">
+                            <p>Paratha</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/momos.png" class="img-fluid">
+                            <p>Momos</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/salad.png" class="img-fluid">
+                            <p>salad</p>
+                        </div>
+                        <div class="col-4 col-md-2 food-item">
+                            <img src="./Images/pastha.png" class="img-fluid">
+                            <p>Pasta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section style="background-color: white;" >
+    <div class="container mt-4" >
+        <h3 class="fw-bold mb-3">Shop groceries on Instamart</h3>
+        <div class="category-slider">
+            <div class="category-card">
+                <img src="./Images/vg1.png!bw700" alt="">
+                <div class="category-title">Fresh Vegetables</div>
+            </div>
+            <div class="category-card">
+                <img src="./Images/ft1.png!bw700" alt="">
+                <div class="category-title">Fresh Fruits</div>
+            </div>
+            <div class="category-card">
+                <img src="./Images/bd,mk,eg.png" alt="">
+                <div class="category-title">Dairy, Bread<br>and Eggs</div>
+            </div>
+            <div class="category-card">
+                <img src="./Images/wht_rc.png" alt="">
+                <div class="category-title">Rice, Atta<br>and Dals</div>
+            </div>
+            <div class="category-card">
+                <img src="./Images/dry fruits.png" alt="">
+                <div class="category-title">Masalas and<br>Dry Fruits</div>
+            </div>
+            <div class="category-card">
+                <img src="./Images/oil.png" alt="">
+                <div class="category-title">Oils and Ghee</div>
+            </div>
+            <div class="category-card">
+                <img src="./Images/Munchies.png" alt="">
+                <div class="category-title">Munchies</div>
+            </div>
+            <div class="category-card">
+                <img src="./Images/Sweet Tooth.jpeg" alt="">
+                <div class="category-title">Sweet Tooth</div>
+            </div>
+            <div class="category-card">
+                <img src="./Images/Cold Drinks and Juices.png" alt="">
+                <div class="category-title">Cold Drinks <br> and Juice</div>
+            </div>
+            <div class="category-card">
+                <img src="./Images/Biscuits and Cakes.png" alt="">
+                <div class="category-title">Biscuits<br> and Cakes</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section>
+    
+<div class="container my-2">
+    <h2 class="fw-bold mb-4">Discover best restaurants on Dineout</h2>
+    <div class="row g-4">
+        <div class="col-md-4 col-lg-3">
+            <div class="restaurant-card p-0">
+                <img src="./Images/rst1.webp" class="restaurant-img" alt="Restaurant">
+                <div class="p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h5 class="fw-bold mb-1">Yaacht Kitchen</h5>
+                        <span class="rating-badge"><i class="fa-solid fa-star" style="color: #ffffff;"></i> 4.0</span>
+                    </div>
+                    <p class="text-muted small mb-1">Continental • Multi Cuisine</p>
+                    <div class="d-flex justify-content-between small">
+                        <span>₹1000 for two</span>
+                        <span>11.2 km</span>
+                    </div>
+                    <p class="mt-1 small text-muted mb-2">Embassy Tech Village, Vennala, Kochi</p>
+                    <span class="badge bg-light text-dark p-2">
+                        Table booking
+                    </span>
+                    <div class="offer-box mt-3">
+                        <b>Up to 10% off with bank offers</b>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-lg-3">
+            <div class="restaurant-card p-0">
+                <img src="./Images/rst2.jpeg" class="restaurant-img" alt="Restaurant">
+                <div class="p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h5 class="fw-bold mb-1">Littile Soi</h5>
+                        <span class="rating-badge"><i class="fa-solid fa-star" style="color: #ffffff;"></i> 4.0</span>
+                    </div>
+                    <p class="text-muted small mb-1">Asian • Japanese</p>
+                    <p class="mt-1 small text-muted mb-2">Panampilly Nagar, Kochi</p>
+                    <span class="badge bg-light text-dark p-2">
+                        Table booking
+                    </span>
+                    <div class="offer-box mt-3">
+                        <b>Up to 10% off with bank offers</b>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-lg-3">
+            <div class="restaurant-card p-0">
+                <img src="./Images/rst3.jpeg" class="restaurant-img" alt="Restaurant">
+
+                <div class="p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h5 class="fw-bold mb-1">Grand Pavillion</h5>
+                        <span class="rating-badge"><i class="fa-solid fa-star" style="color: #ffffff;"></i>4.6</span>
+                    </div>
+                    <p class="text-muted small mb-1">Chinese • Kerela</p>
+                    <p class="mt-1 small text-muted mb-2">Grand Hotel,MG Road, Kochi</p>
+                    <div class="offer-box mt-3">
+                        <b>Up to 10% off with bank offers</b>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-lg-3">
+            <div class="restaurant-card p-0">
+                <img src="./Images/rst4.jpeg" class="restaurant-img" alt="Restaurant">
+
+                <div class="p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h5 class="fw-bold mb-1">Pandhal Cafe & Dell</h5>
+                        <span class="rating-badge"><i class="fa-solid fa-star" style="color: #ffffff;"></i>4.6</span>
+                    </div>
+                    <p class="text-muted small mb-1">Asian • Continental</p>
+                    <div class="d-flex justify-content-between small">
+                        <span>₹1000 for two</span>
+                        <span>5.7 km</span>
+                    </div>
+                    <p class="mt-1 small text-muted mb-2">Fort Kochi, Kochi</p>
+                    <span class="badge bg-light text-dark p-2">
+                         Table booking
+                    </span>
+                    <div class="offer-box mt-3 bg-success text-white">
+                        <b>Flat 10% off on pre-booking</b>
+                    </div>
+                    <div class="offer-box mt-3">
+                        Up to 10% off with bank offers
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<section class="app-section container-fluid" style="background-color: black; ">
+    <div class="row align-items-center justify-content-center">
+        <div class="col-lg-5 text-col">
+            <img src="./Images/Logo.png"
+                 width="290">
+            <h1 class="app-title mt-4 text-white">Get the Swiggy App now!</h1>
+            <p class="app-desc">
+                For best offers and discounts curated specially for you.
+            </p>
+        </div>
+        <div class="col-lg-2 position-relative mt-4 mt-lg-0 text-center">
+            <img src="./Images/bg3.png" class="phone-img">
+        </div>
+    </div>
+</section>
+
+<section   style="background-color: white;">
+    <div class="container py-5">
+    <h2 class="section-title">Cities with food delivery</h2>
+    <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Bangalore</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Gurgaon</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Hyderabad</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Delhi</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Mumbai</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Pune</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Kolkata</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Chennai</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Ahmedabad</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Chandigarh</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order food online in Jaipur</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card" style="color: #FF5200;"><b>Show More</b><i class="fa-solid fa-angle-down" style="color: #ff7b00;"></i></div>
+        </div>
+    </div>
+    <h2 class="section-title mt-5">Cities with grocery delivery</h2>
+    <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Bangalore</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Gurgaon</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Hyderabad</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Delhi</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Mumbai</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Pune</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Kolkata</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Chennai</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Ahmedabad</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Chandigarh</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card">Order grocery delivery in Jaipur</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="city-card" style="color: #FF5200;"><b>Show More</b><i class="fa-solid fa-angle-down" style="color: #ff7b00;"></i></div>
+        </div>
+    </div>
+</div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 mb-4 footer-logo">
+                <img src="./Images/logo1.png" alt="">
+                <p class="mt-3">© 2025 Swiggy Limited</p>
+            </div>
+            <div class="col-md-2 col-6 mb-4">
+                <h6>Company</h6>
+                <a href="#">About Us</a>
+                <a href="#">Swiggy Corporate</a>
+                <a href="#">Careers</a>
+                <a href="#">Team</a>
+                <a href="#">Swiggy One</a>
+                <a href="#">Swiggy Instamart</a>
+                <a href="#">Swiggy Dineout</a>
+                <a href="#">Minis</a>
+                <a href="#">Pyng</a>
+            </div>
+            <div class="col-md-2 col-6 mb-4">
+                <h6>Contact us</h6>
+                <a href="#">Help & Support</a>
+                <a href="#">Partner With Us</a>
+                <a href="#">Ride With Us</a>
+
+                <h6 class="mt-4">Legal</h6>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="col-md-2 col-6 mb-4">
+                <h6>Available in:</h6>
+                <a href="#">Bangalore</a>
+                <a href="#">Gurgaon</a>
+                <a href="#">Hyderabad</a>
+                <a href="#">Delhi</a>
+                <a href="#">Mumbai</a>
+                <a href="#">Pune</a>
+
+                <select class="form-select mt-3" style="max-width:150px;">
+                    <option>685 cities</option>
+                </select>
+            </div>
+            <div class="col-md-2 col-6 mb-4">
+                <h6>Life at Swiggy</h6>
+                <a href="#">Explore With Swiggy</a>
+                <a href="#">Swiggy News</a>
+                <a href="#">Snackables</a>
+
+                <h6 class="mt-4">Social Links</h6>
+                <div class="social-icons">
+                    <i class="bi bi-linkedin"></i>
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-pinterest"></i>
+                    <i class="bi bi-twitter"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <b><hr></b>
+
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Text -->
+            <div class="col-md-8">
+                <h2><b>For better experience, download the Swiggy app now</b></h2>
+            </div>
+            <div class="d-flex app-buttons">
+                <img src="./Images/apple.webp" id="Store"  width="50%" alt="App Store">
+                <img src="./Images/gogle.png" id="Google" width="50%" alt="Google Play">
+            </div>
+
+        </div>
+    </div>
+
+</footer>
+</body>
+</html>
